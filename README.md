@@ -1,5 +1,7 @@
 # SQL-datadigger
 
+# watch video----
+https://drive.google.com/file/d/1QrNIk04kpDFhLk_tRIarLM6IDWs9ZilH/view?usp=drive_link
 
 DataDigger -- Customer & Order Management Database
 A beginner-friendly SQL project that demonstrates database creation,
